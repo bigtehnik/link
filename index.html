@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DarkSite</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    a { color: #58a6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      background: #161b22;
+      border-bottom: 1px solid #30363d;
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo { font-weight: 700; font-size: 1.2rem; color: #e6edf3; }
+    .logo span { color: #58a6ff; }
+    nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    nav a {
+      color: #8b949e;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    nav a:hover, nav a.active {
+      color: #e6edf3;
+      background: #21262d;
+      text-decoration: none;
+    }
+
+    main { max-width: 900px; margin: 0 auto; padding: 32px 20px; }
+
+    .hero { text-align: center; padding: 40px 0 48px; }
+    .hero h1 { font-size: 1.9rem; margin-bottom: 12px; }
+    .hero p { color: #8b949e; margin-bottom: 24px; }
+
+    .btn {
+      display: inline-block;
+      background: #1f6feb;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .btn:hover { background: #58a6ff; text-decoration: none; }
+
+    h2 { font-size: 1.35rem; margin: 36px 0 16px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .card h3 { margin-bottom: 8px; font-size: 1.1rem; }
+    .card p { color: #8b949e; font-size: 0.95rem; margin-bottom: 12px; }
+
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .links a {
+      background: #161b22;
+      border: 1px solid #30363d;
+      padding: 8px 14px;
+      border-radius: 6px;
+      color: #e6edf3;
+    }
+    .links a:hover { border-color: #58a6ff; text-decoration: none; }
+
+    footer {
+      border-top: 1px solid #30363d;
+      margin-top: 48px;
+      padding: 24px 20px;
+      text-align: center;
+      color: #8b949e;
+      font-size: 0.9rem;
+    }
+
+    /* страницы через якоря */
+    section { display: none; }
+    section:target, section#home { display: block; }
+    section:target ~ #home { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#home" class="logo">Dark<span>Site</span></a>
+    <nav>
+      <a href="#home">Главная</a>
+      <a href="#about">О проекте</a>
+      <a href="#services">Сервисы</a>
+      <a href="#links">Ссылки</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Главная -->
+    <section id="home">
+      <div class="hero">
+        <h1>Тёмный минималистичный сайт</h1>
+        <p>Один файл. Работает на GitHub Pages без проблем.</p>
+        <a href="#services" class="btn">Смотреть сервисы</a>
+      </div>
+
+      <h2>Блоки</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>⚡ Быстро</h3>
+          <p>Чистый HTML + CSS. Без фреймворков и внешних зависимостей.</p>
+          <a href="#about">Подробнее →</a>
+        </div>
+        <div class="card">
+          <h3>🔗 Навигация</h3>
+          <p>Переходы между разделами через якоря. Всё на одной странице.</p>
+          <a href="#links">Ссылки →</a>
+        </div>
+        <div class="card">
+          <h3>🌙 Тёмная тема</h3>
+          <p>Приятные цвета, без резких контрастов. Читается комфортно.</p>
+          <a href="#contact">Контакты →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- О проекте -->
+    <section id="about">
+      <h2>О проекте</h2>
+      <div class="card">
+        <p>Минималистичная версия сайта специально под GitHub Pages.</p>
+        <p style="margin-top:12px;color:#8b949e">
+          • Один HTML-файл<br>
+          • Без Google Fonts и внешних скриптов<br>
+          • Тёмная тема<br>
+          • Навигация по якорям<br>
+          • Адаптивная сетка
+        </p>
+      </div>
+      <div class="links" style="margin-top:20px">
+        <a href="#home">← На главную</a>
+        <a href="#services">Сервисы</a>
+      </div>
+    </section>
+
+    <!-- Сервисы -->
+    <section id="services">
+      <h2>Сервисы</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>🖥️ Сайты</h3>
+          <p>Статические страницы, лендинги, дашборды.</p>
+        </div>
+        <div class="card">
+          <h3>📊 Дашборды</h3>
+          <p>Метрики, графики, панели сигналов.</p>
+        </div>
+        <div class="card">
+          <h3>🔧 Автоматизация</h3>
+          <p>Скрипты, API, мониторинг.</p>
+        </div>
+        <div class="card">
+          <h3>🛡️ Инфраструктура</h3>
+          <p>Docker, Nginx, Prometheus, бэкапы.</p>
+        </div>
+      </div>
+      <div class="links" style="margin-top:20px">
+        <a href="#home">← На главную</a>
+        <a href="#contact">Связаться</a>
+      </div>
+    </section>
+
+    <!-- Ссылки -->
+    <section id="links">
+      <h2>Полезные ссылки</h2>
+      <div class="links">
+        <a href="https://developer.mozilla.org/ru/" target="_blank">MDN</a>
+        <a href="https://fastapi.tiangolo.com/" target="_blank">FastAPI</a>
+        <a href="https://www.docker.com/" target="_blank">Docker</a>
+        <a href="https://prometheus.io/" target="_blank">Prometheus</a>
+        <a href="https://grafana.com/" target="_blank">Grafana</a>
+        <a href="https://github.com/" target="_blank">GitHub</a>
+      </div>
+      <div class="links" style="margin-top:24px">
+        <a href="#home">← На главную</a>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact">
+      <h2>Контакты</h2>
+      <div class="card">
+        <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+        <p style="margin-top:8px">Telegram: <a href="https://t.me/" target="_blank">@example</a></p>
+      </div>
+      <div class="links" style="margin-top:20px">
+        <a href="#home">← На главную</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    DarkSite · минималистичная версия · 2026
+  </footer>
+</body>
+</html>
